@@ -68,7 +68,7 @@ jobs:
           to=$(git -C .upstream rev-list --first-parent --reverse "$from..HEAD" |
             awk -v batch="$BATCH" 'NR <= batch { last = $0 } END { print last }')
           if [[ -z "$to" ]]; then echo "Up to date with upstream at $from"; exit 0; fi
-          branch="upstream-sync/${to:0:10}"
+          branch="upstream-sync/${to:0:10}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           brief="upstream/ports/$(date -u +%F)-${to:0:10}.md"
           git switch -c "$branch"
           mkdir -p upstream/ports
