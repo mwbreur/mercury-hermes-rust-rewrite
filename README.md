@@ -99,6 +99,10 @@ Mercury covers everyday Hermes Desktop workflows, but it isn’t a 1:1 replaceme
 
 See the [full feature matrix](FEATURE_PARITY.md) for the workflow-by-workflow comparison.
 
+## Security
+
+Please see [SECURITY.md](SECURITY.md) for private vulnerability reporting and safe-testing guidance.
+
 ## License
 
 MIT; see [LICENSE](LICENSE). The app is derived from Hermes Agent by Nous Research, also MIT. Its notice is in [LICENSE-UPSTREAM-AGENT](LICENSE-UPSTREAM-AGENT). Official binaries embed MPL-2.0 Reliquary; see [RELIQUARY-NOTICE](RELIQUARY-NOTICE) for the pinned source and license. The Hermes name, wordmark and icon belong to Nous Research.
